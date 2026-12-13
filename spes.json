@@ -1,0 +1,20 @@
+{
+  "response": [
+    {
+      "datetime": 1797149331,
+      "timestamp": 1797149331,
+      "filename": "RisingOS-9-261213-0812-VANILLA-COMMUNITY-spes-ota.zip",
+      "id": "119fb22ba43e1c29f12b7c24369edf669572bd81fc26d298da5ef3ea6e4f833b",
+      "romtype": "COMMUNITY",
+      "buildtype": "VANILLA",
+      "size": 1791191616,
+      "url": "https://github.com/sehraan/rising_ota/releases/download/unknown-13.12.2026-VANILLA/RisingOS-9-261213-0812-VANILLA-COMMUNITY-spes-ota.zip",
+      "download": "https://github.com/sehraan/rising_ota/releases/download/unknown-13.12.2026-VANILLA/RisingOS-9-261213-0812-VANILLA-COMMUNITY-spes-ota.zip",
+      "md5": "bfed2508c9eb252c270d925ce0de1fed",
+      "sha256": "119fb22ba43e1c29f12b7c24369edf669572bd81fc26d298da5ef3ea6e4f833b",
+      "version": "unknown",
+      "device": "spes",
+      "maintainer": "sehraan"
+    }
+  ]
+}
